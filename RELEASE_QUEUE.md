@@ -5,7 +5,7 @@ Open this file in your editor and change `[ ]` to `[x]` when you publish a versi
 
 ## 🚀 Published & Backlog Queue
 
-- [ ] **`1.0.49+26.3`** - Migrated `GlobalActionsRuleEntry` Ko-fi click handler to `ClientSupportScreenHelper.openKofi((Screen) null)` for `DasikLibrary 1.13.2` ABI compatibility (`>=1.11.2`) and added Pillar 4 bytecode constant-pool ABI contract test `[BL-CGR-007]`.
+- [x] **`1.0.49+26.3`** - Migrated `GlobalActionsRuleEntry` Ko-fi click handler to `ClientSupportScreenHelper.openKofi((Screen) null)` for `DasikLibrary 1.13.2` ABI compatibility (`>=1.11.2`) and added Pillar 4 bytecode constant-pool ABI contract test `[BL-CGR-007]`.
 - [x] **1.0.48+26.3** - Packaged baseline static refmap (collapsible-game-rules-refmap.json) eliminating FabricLoader startup warning in published JARs, and added automated Pillar 5 refmap contract test.
 - [x] **`1.0.47+26.3`** - Adopted 5-Pillar Testing Harness, purged obsolete ModVersionGuard, fortified thread safety, and added client state machine simulation.
 - [x] **`1.0.46+26.3`** - Official Minecraft 26.3 release port, InputConstants navigation alignment, and DasikLibrary 1.9.2 integration.
