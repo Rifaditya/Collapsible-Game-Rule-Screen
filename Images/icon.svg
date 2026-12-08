@@ -1,27 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
-  <!-- Collapsible GameRules Screen | Dasik Studio Vector Icon -->
+  <!-- Collapsible Game Rules | Dasik Studio Keyword Icon -->
   <rect width="128" height="128" fill="#2A2C2E"/>
+  <rect x="7" y="7" width="114" height="114" rx="12" fill="none" stroke="#35383C" stroke-width="3"/>
   
-  <!-- Expanded top card -->
-  <rect x="18" y="20" width="92" height="20" rx="3" fill="#FFFFFF"/>
-  <polygon points="27,27 35,27 31,34" fill="#2A2C2E"/>
-  <rect x="42" y="28" width="44" height="4" rx="1.5" fill="#2A2C2E"/>
-  <!-- Sub-rule rows -->
-  <rect x="28" y="45" width="82" height="13" rx="2.5" fill="#A7AFB9"/>
-  <rect x="35" y="50" width="44" height="3.5" rx="1.5" fill="#2A2C2E"/>
-  <rect x="90" y="48.5" width="14" height="6" rx="3" fill="#FFFFFF"/>
-  <circle cx="101" cy="51.5" r="2" fill="#2A2C2E"/>
-  <rect x="28" y="62" width="82" height="13" rx="2.5" fill="#A7AFB9"/>
-  <rect x="35" y="67" width="38" height="3.5" rx="1.5" fill="#2A2C2E"/>
-  <rect x="90" y="65.5" width="14" height="6" rx="3" fill="#2A2C2E"/>
-  <circle cx="93" cy="68.5" r="2" fill="#FFFFFF"/>
-  <!-- Collapsed bottom cards -->
-  <rect x="18" y="81" width="92" height="14" rx="2.5" fill="#FFFFFF"/>
-  <polygon points="28,84.5 28,91.5 35,88" fill="#2A2C2E"/>
-  <rect x="42" y="86.5" width="48" height="3.5" rx="1.5" fill="#2A2C2E"/>
-  <rect x="18" y="99" width="92" height="14" rx="2.5" fill="#FFFFFF" opacity="0.88"/>
-  <polygon points="28,102.5 28,109.5 35,106" fill="#2A2C2E"/>
-  <rect x="42" y="104.5" width="36" height="3.5" rx="1.5" fill="#2A2C2E"/>
-
+  <!-- Standalone top accent bar -->
+  <rect x="36" y="24" width="56" height="6" rx="2" fill="#A7AFB9"/>
+  <text x="64" y="76" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-weight="900" font-size="25" letter-spacing="-0.8" fill="#FFFFFF">RULES</text>
+  <rect x="26" y="108" width="76" height="3.5" rx="1.5" fill="#A7AFB9" opacity="0.6"/>
 </svg>
