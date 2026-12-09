@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Environment-100%25_Client--Side-brightgreen?style=for-the-badge" alt="100% Client-Side">
   <img src="https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&logo=java" alt="Java 25">
   <img src="https://img.shields.io/badge/License-GPLv3-red?style=for-the-badge" alt="License GPLv3">
-  <img src="https://img.shields.io/badge/Minecraft-26.2%20|%2026.3+-brightgreen?style=for-the-badge" alt="Minecraft 26.2 | 26.3+">
+  <img src="https://img.shields.io/badge/Minecraft-26.2%20|%2026.3+-brightgreen?style=for-the-badge" alt="Minecraft 26.1.2 to 26.3+">
 </p>
 
 # ⚒️ Collapsible Game Rules
