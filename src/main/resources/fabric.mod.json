@@ -24,7 +24,7 @@
             }
         }
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/collapsiblegamerules/icon.png",
     "environment": "client",
     "entrypoints": {

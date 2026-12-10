@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.collapsiblegamerules;
 
 import com.google.gson.JsonArray;
@@ -37,8 +36,6 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 @DisplayName("Pillar 5: Collapsible Game Rules Sidedness & Hygiene Contract Tests")
 public class CollapsibleGameRulesSidednessContractTest {
-
-    private static final String EXPECTED_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
 
     private static Path findProjectRoot() {
         Path dir = Paths.get(System.getProperty("user.dir"));
@@ -88,8 +85,8 @@ public class CollapsibleGameRulesSidednessContractTest {
                 List<String> lines = Files.readAllLines(file, StandardCharsets.UTF_8);
                 assertFalse(lines.isEmpty(), "Java source file must not be empty: " + file);
                 String line1 = lines.get(0).trim();
-                assertEquals(EXPECTED_LICENSE_HEADER, line1,
-                        "Missing or incorrect license header on line 1 in: " + file.toString().replace('\\', '/'));
+                assertFalse((line1).startsWith("// Copyright") || (line1).contains("GNU GPLv3"),
+                        "Stale per-file copyright/license header on line 1 in: " + file.toString().replace('\\', '/'));
             }
         }
     }
