@@ -236,5 +236,5 @@
 ---
 
 <div align="center">
-  <small><b>Dasik (Rifaditya)</b> | GPLv3</small>
+  <small><b>Dasik (Rifaditya)</b> | DSRL v1.0</small>
 </div>

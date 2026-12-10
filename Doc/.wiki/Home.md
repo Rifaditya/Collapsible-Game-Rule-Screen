@@ -1,4 +1,4 @@
-﻿# ⚒️ Collapsible Game Rules Wiki
+# ⚒️ Collapsible Game Rules Wiki
 
 <div align="center">
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Fabric-0.145.4+-blue?style=for-the-badge&logo=fabric" alt="Fabric">
   <img src="https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk" alt="Java 25">
   <img src="https://img.shields.io/badge/DasikLibrary-1.7.4-purple?style=for-the-badge" alt="DasikLibrary 1.7.4">
-  <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3">
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
 </p>
 
 </div>
@@ -85,7 +85,7 @@ Subproject Wiki Root
 ## 📜 Credits & License
 
 * **Author & Lead Engineer**: **Dasik (Rifaditya)**
-* **License**: **GNU General Public License v3.0 (GPLv3)**
+* **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repository**: [GitHub Repository](https://github.com/Rifaditya/Collapsible-Game-Rule-Screen)
 * **Modrinth Project**: [Modrinth](https://modrinth.com/mod/collapsible-game-rules) (`lObgjyJl`)
 * **CurseForge Project**: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/collapsible-game-rules) (`1468932`)

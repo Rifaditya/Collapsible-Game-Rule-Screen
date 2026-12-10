@@ -11,7 +11,7 @@
 | **コア前提 Mod** | **DasikLibrary** `>=1.7.0` (推奨: `1.7.4`) |
 | **ビルドツール** | Loom `1.15.2` / Gradle `9.3+` (`--no-daemon`) |
 | **動作環境** | **クライアント専用** (`"environment": "client"`) |
-| **ライセンス** | **GPL-3.0-or-later** |
+| **ライセンス** | **DSRL-1.0** |
 
 ---
 
@@ -66,7 +66,7 @@ ModVersionGuard.checkClass("Collapsible Game Rules", "net.minecraft.world.level.
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "main": [

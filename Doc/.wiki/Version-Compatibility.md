@@ -11,7 +11,7 @@
 | **Core Dependency** | **DasikLibrary** `>=1.7.0` (Active: `1.7.4`) |
 | **Build Tooling** | Loom `1.15.2` / Gradle `9.3+` (`--no-daemon`) |
 | **Environment** | **Client-Side Only** (`"environment": "client"`) |
-| **License** | **GPL-3.0-or-later** |
+| **License** | **DSRL-1.0** |
 
 ---
 
@@ -85,7 +85,7 @@ The mod declares its exact dependencies in `src/main/resources/fabric.mod.json`:
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "main": [

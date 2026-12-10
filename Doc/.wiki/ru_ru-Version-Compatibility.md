@@ -11,7 +11,7 @@
 | **Базовая библиотека** | **DasikLibrary** `>=1.7.0` (Текущая: `1.7.4`) |
 | **Инструменты сборки** | Loom `1.15.2` / Gradle `9.3+` (`--no-daemon`) |
 | **Окружение** | **Только клиент** (`"environment": "client"`) |
-| **Лицензия** | **GPL-3.0-or-later** |
+| **Лицензия** | **DSRL-1.0** |
 
 ---
 
@@ -85,7 +85,7 @@ ModVersionGuard.checkClass("Collapsible Game Rules", "net.minecraft.world.level.
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "main": [

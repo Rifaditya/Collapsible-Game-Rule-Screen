@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Collapsible Game Rules</b> • Built & Maintained by <b>Dasik (Rifaditya)</b><br>
-  Released under the <b>GNU General Public License v3.0 (GPL-3.0-or-later)</b>
+  Released under the <b>Dasik Source-on-Request License (DSRL v1.0)</b>
 </p>
 
 <p align="center">

@@ -11,7 +11,7 @@
 | **필수 라이브러리** | **DasikLibrary** `>=1.7.0` (현재: `1.7.4`) |
 | **빌드 도구** | Loom `1.15.2` / Gradle `9.3+` (`--no-daemon`) |
 | **실행 환경** | **클라이언트 전용** (`"environment": "client"`) |
-| **라이선스** | **GPL-3.0-or-later** |
+| **라이선스** | **DSRL-1.0** |
 
 ---
 
@@ -64,7 +64,7 @@ ModVersionGuard.checkClass("Collapsible Game Rules", "net.minecraft.world.level.
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "main": [

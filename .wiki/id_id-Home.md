@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Fabric-0.145.4+-blue?style=for-the-badge&logo=fabric" alt="Fabric">
   <img src="https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk" alt="Java 25">
   <img src="https://img.shields.io/badge/DasikLibrary-1.7.4-purple?style=for-the-badge" alt="DasikLibrary 1.7.4">
-  <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3">
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
 </p>
 
 </div>
@@ -85,7 +85,7 @@ Root Wiki
 ## 📜 Kredit & Lisensi
 
 * **Pembuat & Pengembang Utama**: **Dasik (Rifaditya)**
-* **Lisensi**: **GNU General Public License v3.0 (GPLv3)**
+* **Lisensi**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repositori GitHub**: [GitHub Repository](https://github.com/Rifaditya/Collapsible-Game-Rule-Screen)
 * **Proyek Modrinth**: [Modrinth](https://modrinth.com/mod/collapsible-game-rules) (`lObgjyJl`)
 * **Proyek CurseForge**: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/collapsible-game-rules) (`1468932`)
