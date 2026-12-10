@@ -85,7 +85,7 @@ Wiki 根目錄
 ## 📜 版權與許可協議
 
 * **作者與首席工程師**: **Dasik (Rifaditya)**
-* **開源協議**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
+* **授權協議**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **程式碼倉庫**: [GitHub Repository](https://github.com/Rifaditya/Collapsible-Game-Rule-Screen)
 * **Modrinth 專案**: [Modrinth](https://modrinth.com/mod/collapsible-game-rules) (`lObgjyJl`)
 * **CurseForge 專案**: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/collapsible-game-rules) (`1468932`)
