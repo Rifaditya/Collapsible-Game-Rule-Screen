@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.15.2'
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
     id 'maven-publish'
 }
 
@@ -37,12 +37,6 @@ processResources {
         expand "version": project.version,
                "loader_version": project.fabric_loader_version,
                "minecraft_version": project.minecraft_version
-    }
-}
-
-loom {
-    mixin {
-        defaultRefmapName = "collapsible-game-rules-refmap.json"
     }
 }
 
@@ -89,7 +83,7 @@ afterEvaluate {
                 if (jarFile.exists()) {
                     // 1. Mod Local Archive
                     def mcVer = project.findProperty('minecraft_version') ?: ''
-                    def localArchiveDir = file(mcVer ? "../../Archive Jar of all versions/MC ${mcVer}" : "../../Archive Jar of all versions")
+                    def localArchiveDir = file(mcVer ? "../Archive Jar of all versions/MC ${mcVer}" : "../Archive Jar of all versions")
                     if (localArchiveDir.exists() || localArchiveDir.parentFile?.exists()) {
                         localArchiveDir.mkdirs()
                         copy {
@@ -122,7 +116,7 @@ afterEvaluate {
                                 def curPath = projectDir.canonicalPath.replace('\\', '/').toLowerCase()
                                 def matchedMod = hubJson.find { name, data ->
                                     data.root_dir && curPath.contains(data.root_dir.replace('\\', '/').toLowerCase())
-                                }?.key
+                                }?.key ?: 'Collapsible Game Rules'
                                 if (matchedMod) {
                                     File targetArchiveDir = new File(hubDir, "archives/${matchedMod}")
                                     if (!targetArchiveDir.exists()) {

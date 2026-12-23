@@ -149,7 +149,7 @@ class CategoryTreeBuilderTest {
         }
 
         @Override
-        public void extractContent(net.minecraft.client.gui.GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a) {
+        public void extractContent(net.minecraft.client.gui.GuiGraphicsExtractor graphics, boolean hovered) {
             // No-op for unit tests
         }
     }

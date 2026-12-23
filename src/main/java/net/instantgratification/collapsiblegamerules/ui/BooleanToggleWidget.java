@@ -34,7 +34,7 @@ public class BooleanToggleWidget extends AbstractButton {
         this.setMessage(getDisplayComponent(this.state));
         net.minecraft.client.Minecraft.getInstance().getSoundManager().play(
                 net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(
-                        net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                        net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
         if (this.onToggle != null) {
             this.onToggle.accept(this.state);
         }
@@ -46,7 +46,7 @@ public class BooleanToggleWidget extends AbstractButton {
     }
 
     @Override
-    public void extractContents(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractContents(GuiGraphicsExtractor graphics) {
         int leftX = this.getX();
         int topY = this.getY();
         int rightX = leftX + this.getWidth();

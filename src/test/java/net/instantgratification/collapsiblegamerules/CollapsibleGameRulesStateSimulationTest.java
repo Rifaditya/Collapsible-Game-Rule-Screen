@@ -365,7 +365,7 @@ public class CollapsibleGameRulesStateSimulationTest {
         }
 
         @Override
-        public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a) {
+        public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
             // No-op for headless unit test
         }
     }

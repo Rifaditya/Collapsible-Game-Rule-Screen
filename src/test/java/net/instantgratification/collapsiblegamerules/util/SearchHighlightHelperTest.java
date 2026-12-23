@@ -1,13 +1,28 @@
 package net.instantgratification.collapsiblegamerules.util;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.Style;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class SearchHighlightHelperTest {
+
+    private static List<Component> flatten(Component component) {
+        List<Component> parts = new ArrayList<>();
+        component.visitUnbounded((style, text) -> {
+            if (!text.isEmpty()) {
+                parts.add(Component.literal(text).withStyle(style));
+            }
+            return Optional.empty();
+        }, Style.EMPTY);
+        return parts;
+    }
 
     @Test
     @DisplayName("Null or empty text returns empty component")
@@ -48,7 +63,7 @@ class SearchHighlightHelperTest {
         assertEquals("Random_Tick_Speed", res.getString());
 
         // Verify that the highlighted sibling contains the matched text with style
-        boolean foundHighlightedSibling = res.toFlatList().stream()
+        boolean foundHighlightedSibling = flatten(res).stream()
                 .anyMatch(c -> "Tick".equals(c.getString()) && c.getStyle().getColor() != null);
         assertTrue(foundHighlightedSibling, "Expected sibling with 'Tick' to carry highlight style");
     }
@@ -59,7 +74,7 @@ class SearchHighlightHelperTest {
         Component res = SearchHighlightHelper.highlight("random_tick_speed", "random");
         assertEquals("random_tick_speed", res.getString());
 
-        boolean foundPrefix = res.toFlatList().stream()
+        boolean foundPrefix = flatten(res).stream()
                 .anyMatch(c -> "random".equals(c.getString()) && c.getStyle().getColor() != null);
         assertTrue(foundPrefix);
     }
@@ -70,7 +85,7 @@ class SearchHighlightHelperTest {
         Component res = SearchHighlightHelper.highlight("random_tick_speed", "speed");
         assertEquals("random_tick_speed", res.getString());
 
-        boolean foundSuffix = res.toFlatList().stream()
+        boolean foundSuffix = flatten(res).stream()
                 .anyMatch(c -> "speed".equals(c.getString()) && c.getStyle().getColor() != null);
         assertTrue(foundSuffix);
     }
@@ -81,7 +96,7 @@ class SearchHighlightHelperTest {
         Component res = SearchHighlightHelper.highlight("freeze_damage", "e");
         assertEquals("freeze_damage", res.getString());
 
-        long highlightedCount = res.toFlatList().stream()
+        long highlightedCount = flatten(res).stream()
                 .filter(c -> "e".equals(c.getString()) && c.getStyle().getColor() != null)
                 .count();
         assertEquals(4, highlightedCount, "Expected 4 'e' substrings to be highlighted in 'freeze_damage'");
@@ -93,7 +108,7 @@ class SearchHighlightHelperTest {
         Component res = SearchHighlightHelper.highlight("fire", "fire");
         assertEquals("fire", res.getString());
 
-        boolean foundWhole = res.toFlatList().stream()
+        boolean foundWhole = flatten(res).stream()
                 .anyMatch(c -> "fire".equals(c.getString()) && c.getStyle().getColor() != null);
         assertTrue(foundWhole);
     }
@@ -104,7 +119,7 @@ class SearchHighlightHelperTest {
         Component res = SearchHighlightHelper.highlight("keep_inventory", "inventory", ChatFormatting.GOLD);
         assertEquals("keep_inventory", res.getString());
 
-        boolean foundGold = res.toFlatList().stream()
+        boolean foundGold = flatten(res).stream()
                 .anyMatch(c -> "inventory".equals(c.getString()) && c.getStyle().getColor() != null);
         assertTrue(foundGold);
     }

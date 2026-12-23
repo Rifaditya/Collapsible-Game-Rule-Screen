@@ -187,7 +187,7 @@ public abstract class AbstractGameRulesScreenRuleListMixin
             }
             net.minecraft.client.Minecraft.getInstance().getSoundManager()
                     .play(net.minecraft.client.resources.sounds.SimpleSoundInstance
-                            .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                            .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
             GameRuleStateConfig.saveIfDirty();
             this.lastModifiedCount = -1;
             this.cachedBadge = null;
@@ -205,7 +205,9 @@ public abstract class AbstractGameRulesScreenRuleListMixin
         }
 
         @Override
-        public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a) {
+        public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
+            int mouseX = graphics.mouseX();
+            int mouseY = graphics.mouseY();
             net.minecraft.client.gui.Font font = net.minecraft.client.Minecraft.getInstance().font;
 
             int leftX = this.getX() + 8;
@@ -350,7 +352,7 @@ public abstract class AbstractGameRulesScreenRuleListMixin
                 this.toggleAction.run();
                 net.minecraft.client.Minecraft.getInstance().getSoundManager()
                         .play(net.minecraft.client.resources.sounds.SimpleSoundInstance
-                                .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                                .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             }
             return false;
@@ -363,15 +365,15 @@ public abstract class AbstractGameRulesScreenRuleListMixin
                 this.toggleAction.run();
                 net.minecraft.client.Minecraft.getInstance().getSoundManager()
                         .play(net.minecraft.client.resources.sounds.SimpleSoundInstance
-                                .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                                .forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             } else if (keyCode == com.mojang.blaze3d.platform.InputConstants.KEY_LEFT && this.expanded) {
                 this.toggleAction.run();
-                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             } else if (keyCode == com.mojang.blaze3d.platform.InputConstants.KEY_RIGHT && !this.expanded) {
                 this.toggleAction.run();
-                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             }
             return super.keyPressed(event);
@@ -388,7 +390,7 @@ public abstract class AbstractGameRulesScreenRuleListMixin
         }
 
         @Override
-        public NarrationPriority narrationPriority() {
+        public NarrationPriority narrationPriority(net.minecraft.client.gui.narration.NarrationTrigger narrationTrigger) {
             return NarrationPriority.HOVERED;
         }
 

@@ -50,7 +50,7 @@ public abstract class BooleanRuleEntryMixin extends AbstractGameRulesScreen.Rule
     ) {
         this.collapsible_game_rules$screen = screen;
         this.collapsible_game_rules$rule = rule;
-        this.checkbox.visible = false;
+        this.checkbox.setVisible(false);
         boolean initialVal = Boolean.TRUE.equals(this.checkbox.getValue());
 
         this.collapsible_game_rules$toggleWidget = new BooleanToggleWidget(
@@ -103,16 +103,13 @@ public abstract class BooleanRuleEntryMixin extends AbstractGameRulesScreen.Rule
     @Inject(method = "extractContent", at = @At("TAIL"))
     private void collapsible_game_rules$renderCustomToggle(
             GuiGraphicsExtractor graphics,
-            int mouseX,
-            int mouseY,
             boolean hovered,
-            float partialTick,
             CallbackInfo ci
     ) {
         if (this.collapsible_game_rules$toggleWidget != null) {
             this.collapsible_game_rules$toggleWidget.setX(this.getContentRight() - 45);
             this.collapsible_game_rules$toggleWidget.setY(this.getContentY());
-            this.collapsible_game_rules$toggleWidget.extractRenderState(graphics, mouseX, mouseY, partialTick);
+            this.collapsible_game_rules$toggleWidget.extractRenderState(graphics);
         }
     }
 }

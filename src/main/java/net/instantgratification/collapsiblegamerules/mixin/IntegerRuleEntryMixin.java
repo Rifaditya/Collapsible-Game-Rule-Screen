@@ -78,7 +78,7 @@ public abstract class IntegerRuleEntryMixin extends AbstractGameRulesScreen.Rule
         }
 
         if (config != null) {
-            this.input.visible = false;
+            this.input.setVisible(false);
             int initialVal = config.min();
             try {
                 initialVal = Integer.parseInt(this.input.getValue());
@@ -131,16 +131,13 @@ public abstract class IntegerRuleEntryMixin extends AbstractGameRulesScreen.Rule
     @Inject(method = "extractContent", at = @At("TAIL"))
     private void collapsible_game_rules$renderCustomSlider(
             GuiGraphicsExtractor graphics,
-            int mouseX,
-            int mouseY,
             boolean hovered,
-            float partialTick,
             CallbackInfo ci
     ) {
         if (this.collapsible_game_rules$sliderWidget != null) {
             this.collapsible_game_rules$sliderWidget.setX(this.getContentRight() - 65);
             this.collapsible_game_rules$sliderWidget.setY(this.getContentY());
-            this.collapsible_game_rules$sliderWidget.extractRenderState(graphics, mouseX, mouseY, partialTick);
+            this.collapsible_game_rules$sliderWidget.extractRenderState(graphics);
         }
     }
 }

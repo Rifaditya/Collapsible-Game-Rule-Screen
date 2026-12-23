@@ -19,3 +19,4 @@ This directory contains individual atomic ticket specifications for **Collapsibl
 
 > [!NOTE]
 > All ticket files are monotonically numbered starting after highest historical IDs. Never reset to `001`.
+| `[BL-CGR-008]` | `[TECH_DEBT]` | Port & Verify Anchor 7: Collapsible Game Rules for MC 26.4.1 | `📌 DEFERRED` | [BL-CGR-008.md](BL-CGR-008.md) |

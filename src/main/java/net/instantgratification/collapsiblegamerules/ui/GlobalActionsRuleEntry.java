@@ -33,7 +33,9 @@ public class GlobalActionsRuleEntry extends AbstractGameRulesScreen.RuleEntry im
     }
 
     @Override
-    public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a) {
+    public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
+        int mouseX = graphics.mouseX();
+        int mouseY = graphics.mouseY();
         int card1Left = this.getX();
         int totalRight = this.getX() + this.getWidth();
         int topY = this.getY() + 3;
@@ -115,14 +117,14 @@ public class GlobalActionsRuleEntry extends AbstractGameRulesScreen.RuleEntry im
 
             if (mouseX >= card1Left && mouseX <= card1Right) {
                 this.expandAll.run();
-                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             } else if (mouseX >= card2Left && mouseX <= card2Right) {
                 this.collapseAll.run();
-                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 return true;
             } else if (mouseX >= kofiLeft && mouseX <= totalRight) {
-                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK, 1.0F));
+                net.minecraft.client.Minecraft.getInstance().getSoundManager().play(net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(net.minecraft.sounds.SoundEvents.UI_BUTTON_CLICK));
                 ClientSupportScreenHelper.openKofi((Screen) null);
                 return true;
             }
@@ -141,7 +143,7 @@ public class GlobalActionsRuleEntry extends AbstractGameRulesScreen.RuleEntry im
     }
 
     @Override
-    public NarrationPriority narrationPriority() {
+    public NarrationPriority narrationPriority(net.minecraft.client.gui.narration.NarrationTrigger narrationTrigger) {
         return NarrationPriority.HOVERED;
     }
 
